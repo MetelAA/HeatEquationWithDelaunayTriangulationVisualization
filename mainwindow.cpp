@@ -106,10 +106,8 @@ void MainWindow::onNextButtonClicked()
     qDebug() << allNumData.common_frames();
 
     auto* player = new HeatMapPlayerWindow(allNumData);
-    player->setAttribute(Qt::WA_DeleteOnClose);   // окно удалится при закрытии
-
-    // 3. Показать плеер и скрыть (или закрыть) главное окно
-    this->hide();    // или this->close() если не нужно возвращаться
+    player->setAttribute(Qt::WA_DeleteOnClose);
+    this->hide();
     player->show();
 
 
